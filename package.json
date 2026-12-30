@@ -1,0 +1,12 @@
+{
+  "name": "ember-and-plate",
+  "version": "1.0.0",
+  "description": "Kitchen & Plate — Full-stack Indian food ordering website with zero-dependency Node.js backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

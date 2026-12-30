@@ -1,0 +1,86 @@
+[
+  {
+    "id": "EP-1001",
+    "customer": {
+      "name": "Aarav Mehta",
+      "phone": "+91 98201 44512",
+      "address": "Flat 402, Lotus Heights, Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038",
+      "instructions": "Call at the main gate; leave with security if unavailable"
+    },
+    "paymentMethod": "UPI",
+    "items": [
+      {
+        "id": "paneer-tikka-masala",
+        "name": "Paneer Tikka Masala",
+        "price": 329,
+        "quantity": 1,
+        "image": "/images/paneer-tikka.jpg",
+        "artTheme": "paneer-tikka",
+        "artIcon": "🧈",
+        "lineTotal": 329
+      },
+      {
+        "id": "hyderabadi-dum-biryani",
+        "name": "Hyderabadi Dum Biryani",
+        "price": 389,
+        "quantity": 1,
+        "image": "/images/hyderabadi-biryani.jpg",
+        "artTheme": "biryani",
+        "artIcon": "🍚",
+        "lineTotal": 389
+      }
+    ],
+    "promoCode": "WELCOME10",
+    "pricing": {
+      "subtotal": 718,
+      "discount": 71.8,
+      "deliveryFee": 0,
+      "tax": 32.31,
+      "total": 678.51
+    },
+    "status": "Delivered",
+    "etaMinutes": 0,
+    "createdAt": "2026-12-27T15:18:00.000Z",
+    "updatedAt": "2026-12-27T15:46:05.255Z"
+  },
+  {
+    "id": "EP-1002",
+    "customer": {
+      "name": "Priya Sharma",
+      "phone": "+91 98112 77834",
+      "address": "B-24, Hauz Khas Enclave, Near Deer Park, New Delhi, Delhi 110016",
+      "instructions": "Please include extra mint chutney and green chilies"
+    },
+    "paymentMethod": "Card on Delivery",
+    "items": [
+      {
+        "id": "charred-paneer-bowl",
+        "name": "Charred Paneer Tikka Bowl",
+        "price": 319,
+        "quantity": 2,
+        "image": "/images/veggie-bowl.jpg",
+        "lineTotal": 638
+      },
+      {
+        "id": "peri-peri-chicken-burger",
+        "name": "Peri-Peri Chicken Tikka Burger",
+        "price": 299,
+        "quantity": 1,
+        "image": "/images/crispy-chicken.jpg",
+        "lineTotal": 299
+      }
+    ],
+    "promoCode": "EMBER15",
+    "pricing": {
+      "subtotal": 937,
+      "discount": 140.55,
+      "deliveryFee": 0,
+      "tax": 39.82,
+      "total": 836.27
+    },
+    "status": "Delivered",
+    "etaMinutes": 0,
+    "createdAt": "2026-12-27T13:10:00.000Z",
+    "updatedAt": "2026-12-27T13:48:00.000Z"
+  }
+]
